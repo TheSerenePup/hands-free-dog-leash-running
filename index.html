@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>The 7‑Day Vet Walk Plan | Start Small, Finish Strong</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #faf9f6;
+            color: #1e1e1e;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* mobile-first container */
+        .page {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* premium serif for article body */
+        .article-body {
+            font-family: 'Georgia', 'Times New Roman', Times, serif;
+        }
+
+        /* buttons & badges */
+        .badge {
+            display: inline-block;
+            background: #e9e3d9;
+            color: #2c3a2b;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            padding: 4px 12px;
+            border-radius: 40px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 600;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            margin: 16px 0 12px;
+            color: #1a2e1a;
+        }
+
+        h2 {
+            font-size: 1.9rem;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            margin: 36px 0 16px;
+            color: #1e3a1e;
+            border-left: 4px solid #7da17d;
+            padding-left: 18px;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            font-weight: 500;
+            margin: 28px 0 8px;
+            color: #2a462a;
+        }
+
+        .subhead {
+            font-size: 1.25rem;
+            color: #3e4e3e;
+            margin-bottom: 24px;
+            font-weight: 400;
+            border-bottom: 1px solid #d9d2c5;
+            padding-bottom: 20px;
+        }
+
+        /* hero image placeholder */
+        .hero-img {
+            background: linear-gradient(145deg, #b7c9b0 0%, #d4e0cf 100%);
+            border-radius: 28px;
+            aspect-ratio: 2 / 3;
+            max-width: 100%;
+            margin: 24px 0 20px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: flex-start;
+            padding: 20px;
+            box-shadow: 0 12px 24px -10px rgba(40, 60, 30, 0.12);
+            border: 1px solid rgba(120, 140, 100, 0.15);
+            background-image: url('data:image/svg+xml;utf8,<svg width="100%" height="100%" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg"><circle cx="80" cy="180" r="30" fill="%2388a37f" opacity="0.25"/><circle cx="150" cy="220" r="45" fill="%2366855d" opacity="0.15"/><path d="M0 300 L200 300 L200 240 Q160 200 130 220 Q90 250 50 210 Q30 190 0 220 Z" fill="%233c5e3c" opacity="0.2"/><path d="M70 250 Q100 180 160 190" stroke="%23fbf5e3" stroke-width="3" fill="none" opacity="0.7"/><path d="M30 270 L180 270" stroke="%23fbf5e3" stroke-width="2.5" opacity="0.6"/></svg>');
+            background-size: cover;
+            background-position: bottom;
+            background-blend-mode: overlay;
+            color: white;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            font-weight: 500;
+            position: relative;
+        }
+
+        .hero-img::after {
+            content: "🐾 low-angle · morning dew · paws on grass";
+            position: absolute;
+            bottom: 16px;
+            left: 20px;
+            font-size: 0.85rem;
+            background: rgba(30, 40, 20, 0.5);
+            backdrop-filter: blur(6px);
+            padding: 6px 14px;
+            border-radius: 40px;
+            color: #fefcf0;
+            letter-spacing: 0.3px;
+            border: 1px solid rgba(255,255,240,0.2);
+        }
+
+        .cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin: 28px 0 32px;
+        }
+
+        .btn-primary {
+            background: #1e3a1e;
+            color: white;
+            border: none;
+            padding: 16px 28px;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 1.2rem;
+            box-shadow: 0 8px 14px -6px rgba(20, 50, 20, 0.2);
+            cursor: pointer;
+            transition: 0.2s;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+            border: 1px solid #2f5a2f;
+            flex: 1 0 180px;
+        }
+
+        .btn-primary:hover {
+            background: #2c4f2c;
+            box-shadow: 0 10px 18px -8px #1e3a1e60;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 1.5px solid #2e4d2e;
+            color: #1e3a1e;
+            padding: 16px 24px;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            text-decoration: none;
+            text-align: center;
+            flex: 1 0 140px;
+            backdrop-filter: blur(4px);
+            transition: 0.2s;
+        }
+
+        .btn-secondary:hover {
+            background: #eef4ea;
+        }
+
+        .benefit-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            background: #edf3e9;
+            padding: 28px 22px;
+            border-radius: 36px;
+            margin: 32px 0 20px;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+        }
+
+        .benefit-icon {
+            font-size: 28px;
+        }
+
+        .benefit-text strong {
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 6px;
+            color: #1e3a1e;
+        }
+
+        .insight-box {
+            background: #f5efe8;
+            padding: 24px 24px;
+            border-radius: 24px;
+            margin: 36px 0;
+            font-style: italic;
+            border-left: 8px solid #7fa37f;
+            font-size: 1.2rem;
+            color: #1e2e1e;
+            box-shadow: 0 4px 8px #d4d9ce40;
+        }
+
+        /* checklist */
+        .checklist-section {
+            background: #ffffffdd;
+            backdrop-filter: blur(4px);
+            border-radius: 32px;
+            padding: 28px 20px;
+            margin: 40px 0;
+            border: 1px solid #cad9c0;
+            box-shadow: 0 12px 28px -12px rgba(0,0,0,0.08);
+        }
+
+        .checklist {
+            list-style: none;
+        }
+
+        .checklist li {
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-size: 1.15rem;
+            border-bottom: 1px dashed #c2cfb5;
+            padding-bottom: 16px;
+        }
+
+        .checklist li:last-child {
+            border-bottom: 0;
+        }
+
+        .checklist input[type="checkbox"] {
+            width: 26px;
+            height: 26px;
+            accent-color: #2e5e2e;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        /* product card */
+        .product-card {
+            background: white;
+            border-radius: 28px;
+            padding: 26px 22px;
+            box-shadow: 0 18px 30px -12px rgba(30, 50, 20, 0.1);
+            margin: 40px 0;
+            border: 1px solid #e2eadb;
+            display: flex;
+            flex-direction: column;
+            transition: 0.15s;
+        }
+
+        .product-img-placeholder {
+            background: #dbe6d4;
+            border-radius: 24px;
+            height: 200px;
+            width: 100%;
+            margin-bottom: 22px;
+            background-image: url('https://i.imgur.com/HambgP8.jpeg');
+            background-size: cover;
+            background-position: center 30%;
+            border: 2px solid #bfd2b2;
+            box-shadow: inset 0 0 0 1px #f6faf2;
+        }
+
+        .product-title {
+            font-size: 1.9rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #1f351f;
+        }
+
+        .product-benefit {
+            font-size: 1.1rem;
+            margin: 12px 0 16px;
+            color: #2c402c;
+            border-left: 3px solid #9bb892;
+            padding-left: 16px;
+        }
+
+        .why-helps {
+            background: #f6fbf3;
+            padding: 16px 18px;
+            border-radius: 20px;
+            margin: 10px 0 22px;
+            color: #1e3a1e;
+            font-weight: 450;
+        }
+
+        .btn-product {
+            background: #1e3a1e;
+            color: white;
+            padding: 16px 10px;
+            text-align: center;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.25rem;
+            display: block;
+            border: 1px solid #3f663f;
+            transition: 0.15s;
+        }
+
+        .btn-product:hover {
+            background: #2c562c;
+        }
+
+        .footnote {
+            font-size: 0.9rem;
+            margin-top: 12px;
+            text-align: center;
+            opacity: 0.75;
+        }
+
+        .final-cta {
+            background: #e1e9db;
+            border-radius: 40px;
+            padding: 38px 28px;
+            text-align: center;
+            margin: 48px 0 36px;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to right, #d0dbc8, transparent);
+            margin: 40px 0;
+        }
+
+        /* typography extras */
+        .article-body p {
+            margin-bottom: 1.3rem;
+            font-size: 1.16rem;
+            color: #202b20;
+        }
+
+        .small-meta {
+            color: #4d624d;
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        @media (min-width: 600px) {
+            .benefit-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            h1 {
+                font-size: 3rem;
+            }
+        }
+
+        /* interactive checklist (minimal js) */
+        .checklist-reset {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 8px;
+        }
+        .reset-btn {
+            background: none;
+            border: 1px solid #aec0a4;
+            padding: 8px 16px;
+            border-radius: 30px;
+            color: #2a432a;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+
+        /* utility */
+        .text-center { text-align: center; }
+        .mt-2 { margin-top: 8px; }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- HERO SECTION -->
+    <div style="margin-top: 18px;">
+        <span class="badge">🗓️ 7-DAY PLAN · VET APPROVED</span>
+    </div>
+    <h1>THE 'MONDAY–SUNDAY'<br>WALK PLAN. 🗓️🚶‍♂️</h1>
+    <div class="subhead">Start Small, Finish Strong. Vet Approved. <br>Printable schedule for overweight dogs · free guide</div>
+
+    <!-- image placeholder with cinematic low-angle reference -->
+    <div class="hero-img"></div>
+    
+    <div class="cta-group">
+        <a href="#" class="btn-primary">📥 Download Plan →</a>
+        <a href="#" class="btn-secondary">📋 Preview schedule</a>
+    </div>
+    <p style="margin-top: -8px; font-size: 0.95rem; color: #415f41;">🗓️ Weekly walking schedule overweight dog — free PDF. Vet-designed dog walking plan.</p>
+
+    <!-- HOOK / BENEFIT SECTION (from pin description) -->
+    <div class="benefit-grid">
+        <div class="benefit-item">
+            <span class="benefit-icon">📅</span>
+            <div class="benefit-text"><strong>Monday–Sunday clarity</strong> No more guesswork: daily minutes mapped for safe weight loss.</div>
+        </div>
+        <div class="benefit-item">
+            <span class="benefit-icon">🩺</span>
+            <div class="benefit-text"><strong>Vet-designed progression</strong> Start with 10 min, build stamina without joint stress.</div>
+        </div>
+        <div class="benefit-item">
+            <span class="benefit-icon">🐕</span>
+            <div class="benefit-text"><strong>For the plan‑loving owner</strong> Printable, fridge‑ready. You’ll know exactly what to do.</div>
+        </div>
+        <div class="benefit-item">
+            <span class="benefit-icon">⚡</span>
+            <div class="benefit-text"><strong>Consistency made effortless</strong> With the right gear, walks become your favorite ritual.</div>
+        </div>
+    </div>
+
+    <!-- FULL ARTICLE SECTION (serif, professional) -->
+    <div class="article-body">
+        <!-- 1. Problem Identification -->
+        <h2>Your dog needs to move — but where do you start?</h2>
+        <p>You love your dog. You’ve noticed the extra weight, the slower pace, the heavy panting after a short stroll. Vets recommend more exercise, yet every walk feels like a guessing game: <em>“Am I doing too much? Too little? Will this actually help?”</em> The lack of a clear, week‑by‑week plan leaves you stuck. And without structure, even the best intentions fade by Thursday.</p>
+        
+        <!-- 2. Why This Problem Happens -->
+        <h2>Why most walking routines fail (it’s not your fault)</h2>
+        <p>Hidden causes lurk behind inconsistent walks: an overwhelming amount of conflicting advice, fear of overexerting an overweight dog, and physical discomfort — for <em>you</em>. A tangled leash, shoulder strain, and the inability to use your hands turn a walk into a chore. When the equipment fights you, the plan falls apart. The real barrier isn’t motivation; it’s friction.</p>
+        
+        <div class="insight-box">
+            “Walking should feel natural — for both ends of the leash. When you remove the daily struggle, consistency becomes automatic.”
+        </div>
+
+        <!-- 3. Emotional + Practical Impact -->
+        <h2>What’s really at stake: comfort, confidence, and connection</h2>
+        <p>An overweight dog isn’t just a number on a scale. It’s the guilt when you skip a walk. The worry about long‑term health. The time spent researching instead of doing. And for you — the aching shoulder, the tangled phone, the spilled coffee. When walks are a hassle, your peace of mind erodes. But when they flow, everything changes: more energy, a calmer pup, and the quiet pride of showing up every single day.</p>
+
+        <!-- 4. Solutions / Tips Section (step-by-step plan) -->
+        <h2>The 7‑Day “Start Small, Finish Strong” Walk Plan</h2>
+        <p>This vet‑informed schedule removes decision fatigue. It’s designed for overweight beginners. Rest days are non‑negotiable — they build recovery and prevent injury.</p>
+        
+        <h3>📆 Week 1: Foundation</h3>
+        <ul style="margin-left: 24px; margin-bottom: 24px; font-size: 1.1rem;">
+            <li><strong>Monday:</strong> 10 minutes · easy sniffing pace</li>
+            <li><strong>Tuesday:</strong> 12 minutes · same route, steady</li>
+            <li><strong>Wednesday:</strong> REST · mental enrichment instead</li>
+            <li><strong>Thursday:</strong> 15 minutes · slightly brisker, but still comfortable</li>
+            <li><strong>Friday:</strong> 12 minutes · active recovery walk</li>
+            <li><strong>Saturday:</strong> 18 minutes · gentle exploration</li>
+            <li><strong>Sunday:</strong> REST · celebrate with cuddles</li>
+        </ul>
+
+        <h3>📈 The Progression Rule (what to do next)</h3>
+        <p>Each following week, add <strong>2 minutes only to the longest walk</strong> (Saturday). Keep the pattern: short walks, rest days, one longer walk. This gradual overload protects joints and builds real fitness. <em>What to avoid:</em> doubling time too fast, skipping rest, or walking on hot pavement.</p>
+        
+        <h3>🛠️ Beginner-friendly gear tip</h3>
+        <p>Before you even lace up, the right setup matters. A hands‑free leash lets you walk naturally — no more arm fatigue or constant adjusting. (We’ll get to the exact tool in a moment.)</p>
+
+        <!-- 5. Product Recommendation (integrated naturally) -->
+        <h2>The gear that makes the plan stick (for you)</h2>
+        <p>You’ve got the schedule. Now let’s make sure your body doesn’t give up before your dog’s does. When your hands are free and the leash absorbs shock, walks stop feeling like a shoulder workout and start feeling like a shared adventure.</p>
+
+        <!-- product card (single, as requested, using provided data) -->
+        <div class="product-card">
+            <div class="product-img-placeholder" aria-label="Hands-free dog leash for running, waist belt with bungee"></div>
+            <div class="product-title">Hands‑free running leash</div>
+            <div class="product-benefit">“Transforms walks from shoulder-straining chores to natural movement.”</div>
+            <div class="why-helps">
+                <strong>✓ Why it helps with this plan:</strong> Bungee section absorbs sudden pulls — less fatigue for you. Padded 2.5” waist belt keeps you comfortable even on Saturday’s 18‑minute walk. Two handles: short for traffic control, long for sniff freedom. And you can finally carry your coffee while walking. This removes the friction that makes you skip days.
+            </div>
+            <a href="https://amzn.to/3PQNC8c" class="btn-product" target="_blank" rel="noopener">🔍 Check price & details →</a>
+            <div class="footnote">#1 recommended for plan‑loving owners · reflective stitching included</div>
+        </div>
+
+        <!-- 6. How to Choose the Right Product -->
+        <h2>How to choose a hands‑free leash (smart buyer’s guide)</h2>
+        <p>Not all waist leashes are equal. For an overweight dog on a progressive plan, look for these non‑negotiables:</p>
+        <ul style="margin: 16px 0 24px 24px; font-size: 1.1rem;">
+            <li><strong>Waist belt width:</strong> at least 2 inches, fully padded — prevents digging.</li>
+            <li><strong>Bungee/shock absorber:</strong> reduces jolts when your dog spots a squirrel.</li>
+            <li><strong>Dual handles:</strong> traffic handle for control, longer handle for relaxed walking.</li>
+            <li><strong>Reflective stitching:</strong> crucial for early morning or evening walks.</li>
+            <li><strong>Quick-release buckle:</strong> safety first.</li>
+        </ul>
+        <p>Budget tip: you don’t need the most expensive option — just ensure it meets these comfort and safety criteria. A quality leash is a one‑time investment in daily consistency.</p>
+
+        <!-- 7. Common Mistakes Section -->
+        <h2>Common mistakes (and how to sidestep them)</h2>
+        <p><strong>❌ Mistake:</strong> Using a standard leash and wrapping it around your wrist. <br>→ <strong>Avoid it by:</strong> Switching to a waist belt — your shoulder and lower back will thank you.</p>
+        <p><strong>❌ Mistake:</strong> Skipping rest days because you feel guilty. <br>→ <strong>Truth:</strong> Rest rebuilds muscle and prevents burnout. Stick to the plan.</p>
+        <p><strong>❌ Mistake:</strong> Overcomplicating the walk. <br>→ <strong>Instead:</strong> Use the minutes as a guide, not a drill. Sniffing is mental exercise too.</p>
+
+        <!-- 8. Quick Daily Action / Checklist Section (interactive) -->
+        <div class="checklist-section">
+            <h3 style="margin-top: 0; border-left: none; padding-left: 0;">✅ Today’s walk checklist (tap to complete)</h3>
+            <ul class="checklist" id="walkChecklist">
+                <li><input type="checkbox" id="item1"> <label for="item1">📋 Check today’s minutes (Mon 10 / Tue 12 …)</label></li>
+                <li><input type="checkbox" id="item2"> <label for="item2">🥤 Hydrate myself & fill dog’s water</label></li>
+                <li><input type="checkbox" id="item3"> <label for="item3">🦮 Clip hands‑free leash (belt secure, bungee ready)</label></li>
+                <li><input type="checkbox" id="item4"> <label for="item4">🐕 Warm‑up: 1 min slow sniff</label></li>
+                <li><input type="checkbox" id="item5"> <label for="item5">⏱️ Walk the exact minutes — no rushing</label></li>
+                <li><input type="checkbox" id="item6"> <label for="item6">🧊 Cool down & praise your pup</label></li>
+            </ul>
+            <div class="checklist-reset">
+                <button class="reset-btn" id="resetChecklist">↻ reset today</button>
+            </div>
+            <p style="margin-top: 20px; font-style: italic; color: #3e5e3e;">Small checkmarks build big momentum. You’ve got this.</p>
+        </div>
+
+        <!-- 9. Conclusion / Encouragement -->
+        <h2>You’re not just following a schedule — you’re rebuilding a habit.</h2>
+        <p>Every 10‑minute walk is a vote for your dog’s health, and for your own peace of mind. The Monday–Sunday plan removes the guesswork; the right gear removes the daily friction. Trust the process. Start small, stay consistent, and watch both of you grow stronger — one walk at a time.</p>
+        
+        <hr>
+        <p style="font-size: 1rem;"><strong>Vet designed dog walking plan · printable dog walking schedule free</strong> — bookmark this page or download the PDF. For the best results, pair with a hands‑free system that works as hard as you do.</p>
+    </div>
+
+    <!-- FINAL CTA / ENCOURAGEMENT BLOCK -->
+    <div class="final-cta">
+        <span style="font-size: 2.2rem; display: block; margin-bottom: 12px;">🐕‍🦺</span>
+        <h3 style="margin: 0 0 12px; border: none; padding: 0;">Ready to make walks effortless?</h3>
+        <p style="margin-bottom: 24px; font-size: 1.2rem;">Get the 7‑day plan + gear that supports your journey.</p>
+        <a href="#" class="btn-primary" style="background: #2a4e2a; display: inline-block; margin-bottom: 8px;">📩 Download free PDF plan</a>
+        <p style="margin-top: 16px; opacity: 0.9;">or <a href="https://amzn.to/3PQNC8c" style="color: #1a351a; font-weight: 600; text-decoration: underline;">check the hands‑free leash →</a></p>
+    </div>
+
+    <!-- tiny footer (non-intrusive) -->
+    <div style="text-align: center; padding: 20px 0 40px; color: #5f735f; border-top: 1px solid #d4dfcc; margin-top: 12px;">
+        <p style="font-size: 0.9rem;">🗓️ Weekly walking schedule overweight dog · Vet-designed · Always ethical, always helpful.</p>
+    </div>
+</div>
+
+<!-- minimal js for checklist interactivity -->
+<script>
+    (function() {
+        const resetBtn = document.getElementById('resetChecklist');
+        const checkboxes = document.querySelectorAll('#walkChecklist input[type="checkbox"]');
+        
+        if (resetBtn) {
+            resetBtn.addEventListener('click', function() {
+                checkboxes.forEach(cb => cb.checked = false);
+            });
+        }
+
+        // optional: store state? not needed, just simple reset.
+        // Also keep it thumb-friendly.
+    })();
+</script>
+
+</body>
+</html>
